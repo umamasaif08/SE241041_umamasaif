@@ -1,0 +1,9 @@
+{
+    "name": "devops-pipeline",
+    "version": "1.0.0",
+    "description": "Node.js application for DevOps CI/CD pipeline",
+    "main": "app.js",
+    "scripts": {
+        "start": "node app.js"
+    }
+}
